@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Игра: Собери лук для VOIS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <!-- Лого VOIS добавлено -->
+            <div class="logo-vois">VOIS</div>
+            <h1>🎮 Собери лук для VOIS</h1>
+            <p>Выбери одежду, макияж, фон и микрофон для идеального образа</p>
+        </div>
+        
+        <div class="game-content">
+            <div class="game-scene" id="game-scene">
+                <img id="avatar" src="body.png" alt="Аватар">
+                <img id="microphone" src="" alt="Микрофон" style="display: none;">
+            </div>
+            
+            <!-- Статус-бар убран -->
+            
+            <div class="game-controls">
+                <div class="tabs">
+                    <button class="tab active" data-tab="clothes">👕 Одежда</button>
+                    <button class="tab" data-tab="makeup">💄 Макияж</button>
+                    <button class="tab" data-tab="background">🎨 Фон</button>
+                    <button class="tab" data-tab="microphone">🎤 Микрофон</button>
+                </div>
+                
+                <div class="variants-grid" id="variants-container">
+                    <!-- Варианты будут загружены через JS -->
+                </div>
+                
+                <div class="action-buttons">
+                    <button class="action-btn primary" id="take-photo">📸 Снять фото!</button>
+                    <button class="action-btn secondary" id="reset">🔄 Сбросить всё</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Модальное окно результата -->
+    <div class="modal" id="result-modal">
+        <div class="modal-content">
+            <h2 id="result-title">Результат</h2>
+            <p id="result-text"></p>
+            <div class="modal-score" id="result-score">0</div>
+            <div class="modal-stars" id="result-stars"></div>
+            <button class="modal-close" id="close-modal">Продолжить</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
